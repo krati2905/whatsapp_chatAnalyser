@@ -4651,5 +4651,428 @@
     ],
     "chat_context": "{\n  \"total_messages\": 412,\n  \"participants\": [\n    \"Bhabhi\",\n    \"Patel Krati\"\n  ],\n  \"date_range\": \"Jun 21, 2024 \\u2013 Aug 16, 2024\",\n  \"days_span\": 55,\n  \"top_senders\": [\n    {\n      \"name\": \"Patel Krati\",\n      \"count\": 201,\n      \"avg_length\": 9\n    },\n    {\n      \"name\": \"Bhabhi\",\n      \"count\": 178,\n      \"avg_length\": 15\n    }\n  ],\n  \"peak_hour\": 22,\n  \"peak_day\": \"Monday\",\n  \"avg_message_length\": 11.8,\n  \"avg_messages_per_day\": 7.5,\n  \"media_count\": 33,\n  \"media_breakdown\": {\n    \"image\": 33,\n    \"links\": 11\n  },\n  \"total_emojis\": 0,\n  \"top_emojis\": [],\n  \"top_words\": [\n    {\n      \"word\": \"che\",\n      \"count\": 16\n    },\n    {\n      \"word\": \"call\",\n      \"count\": 9\n    },\n    {\n      \"word\": \"roadster\",\n      \"count\": 9\n    },\n    {\n      \"word\": \"kidhu\",\n      \"count\": 7\n    },\n    {\n      \"word\": \"com\",\n      \"count\": 7\n    },\n    {\n      \"word\": \"check\",\n      \"count\": 7\n    },\n    {\n      \"word\": \"shirt\",\n      \"count\": 7\n    },\n    {\n      \"word\": \"hve\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"sangria\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"embroidered\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"kurta\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"dupatta\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"http\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"www\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"myntra\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"mailers\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"buy\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"lifestyle\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"printed\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"drop\",\n      \"count\": 6\n    }\n  ],\n  \"sample_messages\": [\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-21T20:54:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Mu pipi krva uthyo to krati no phone lai ayo chu nd maro charge ma mukine ayo chu\",\n      \"ts\": \"2024-06-22T00:39:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"So call me here\",\n      \"ts\": \"2024-06-22T00:39:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"When you get relieved\",\n      \"ts\": \"2024-06-22T00:39:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Sure\",\n      \"ts\": \"2024-06-22T02:04:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"The store is sooooo fucking busy yrrr\",\n      \"ts\": \"2024-06-22T02:37:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\\u00f0\\u0178 \\u0303\\u00ad\",\n      \"ts\": \"2024-06-22T02:37:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Now I\\u00e2\\u20acTMll have new cuts everyday\",\n      \"ts\": \"2024-06-22T04:05:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-22T05:40:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-22T06:24:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-22T07:15:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Hie\",\n      \"ts\": \"2024-06-22T07:16:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Su kro ri\",\n      \"ts\": \"2024-06-22T07:17:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"???\",\n      \"ts\": \"2024-06-22T07:17:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Papa thi vat\",\n      \"ts\": \"2024-06-22T07:17:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Okay\",\n      \"ts\": \"2024-06-22T07:18:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Hi\",\n      \"ts\": \"2024-06-22T07:18:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Ji\",\n      \"ts\": \"2024-06-22T07:18:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\\u00f0\\u0178 \\u0303\\u2039\",\n      \"ts\": \"2024-06-22T23:59:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\\u00f0\\u0178 \\u0303\\u201a\",\n      \"ts\": \"2024-06-22T23:59:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Made by vasanthi\",\n      \"ts\": \"2024-06-23T01:19:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Not that tasty but it\\u00e2\\u20acTMs fine\",\n      \"ts\": \"2024-06-23T01:19:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\\u00f0\\u0178TM\\u201a\",\n      \"ts\": \"2024-06-23T01:19:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-23T07:23:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-23T08:20:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Dika kehvanu rai gayu\",\n      \"ts\": \"2024-06-24T01:43:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Krati no phone mari jode che nd maro gare charge ma che\",\n      \"ts\": \"2024-06-24T01:43:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Ok\",\n      \"ts\": \"2024-06-24T01:46:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Me ema msgs b karya\",\n      \"ts\": \"2024-06-24T01:46:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Reply no wait karati ti\",\n      \"ts\": \"2024-06-24T01:46:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"How can u do this\",\n      \"ts\": \"2024-06-24T01:46:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"??\",\n      \"ts\": \"2024-06-24T01:46:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-24T22:31:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-24T22:41:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-24T22:58:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Sui jaje\",\n      \"ts\": \"2024-06-24T22:58:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Bhagwan nu name lai ne\",\n      \"ts\": \"2024-06-24T22:58:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Sui j jaise\",\n      \"ts\": \"2024-06-24T22:59:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Okay\",\n      \"ts\": \"2024-06-24T22:59:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-24T23:31:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T00:15:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T08:37:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T13:31:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:11:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:11:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:11:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:12:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:12:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:12:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Bhabhi phone to upado ek mast vastu batau\",\n      \"ts\": \"2024-06-25T22:12:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:12:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:12:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Jay e kidhu ne tane\",\n      \"ts\": \"2024-06-25T22:13:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Voice message nu?\",\n      \"ts\": \"2024-06-25T22:13:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Juthhu bolish to Hu tarathi b vat ni karu\",\n      \"ts\": \"2024-06-25T22:14:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Okay ?\",\n      \"ts\": \"2024-06-25T22:14:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:14:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:53:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Ni batau\",\n      \"ts\": \"2024-06-25T23:12:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Kidhu\",\n      \"ts\": \"2024-06-25T23:12:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Modhu\",\n      \"ts\": \"2024-06-25T23:12:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Etlo j problem chhe to\",\n      \"ts\": \"2024-06-25T23:12:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Maf kro mane bs hve maf kro biju kaij kehvu nthi nd kaise nahi hve mu bs atlu maf kro mane\",\n      \"ts\": \"2024-06-25T23:13:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T23:13:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\\u00f0\\u0178TM\\u008f\\u00f0\\u0178\\u008f\\u00bb\",\n      \"ts\": \"2024-06-25T23:13:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T23:14:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Mu avi jaise tya pachi apde bnne karavisu\",\n      \"ts\": \"2024-06-25T23:33:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Don't worry\",\n      \"ts\": \"2024-06-25T23:33:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Ohkay \\u00e2\\u009d\\u00a4\\u00ef \\u0327\\u008f\\u00f0\\u0178\\u00ab\\u00a2\",\n      \"ts\": \"2024-06-25T23:33:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T00:36:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T06:06:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T06:35:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T06:58:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T07:07:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T08:32:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T09:00:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T09:42:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Hello\",\n      \"ts\": \"2024-06-26T19:05:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Where is jay ?\",\n      \"ts\": \"2024-06-26T19:05:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Niche che\",\n      \"ts\": \"2024-06-26T19:15:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Aavya Gare ?\",\n      \"ts\": \"2024-06-26T20:45:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Naaa\",\n      \"ts\": \"2024-06-26T20:45:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\\u00f0\\u0178\\u00a4\\u00a6\\u00f0\\u0178\\u008f\\u00bb\\u00e2\\u20ac\\u008d\\u00e2TM\\u20ac\\u00ef \\u0327\\u008f\",\n      \"ts\": \"2024-06-26T20:45:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Aave etle k j mne call kare\",\n      \"ts\": \"2024-06-26T20:45:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Haa\",\n      \"ts\": \"2024-06-26T20:45:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T22:36:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T22:51:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T22:51:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T22:53:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-27T06:34:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-27T06:37:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-27T07:00:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-27T07:30:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-27T08:27:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-27T08:27:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-27T08:27:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Jayu\",\n      \"ts\": \"2024-06-27T08:42:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"???\",\n      \"ts\": \"2024-06-27T08:42:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Group call na kr\",\n      \"ts\": \"2024-06-27T08:42:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Gare hou tai\",\n      \"ts\": \"2024-06-27T08:42:00\"\n    }\n  ]\n}",
     "message_count": 412
+  },
+  {
+    "id": "c1acdf3e-906a-44a6-9ac5-b8b5fbd3bc18",
+    "created_at": null,
+    "stats": {
+      "total_messages": 412,
+      "total_participants": 2,
+      "participants": [
+        "Bhabhi",
+        "Patel Krati"
+      ],
+      "date_range": "Jun 21, 2024 \u2013 Aug 16, 2024",
+      "days_span": 55,
+      "avg_messages_per_day": 7.5,
+      "most_active_user": "Patel Krati",
+      "top_senders": [
+        {
+          "name": "Patel Krati",
+          "count": 201,
+          "avg_length": 9
+        },
+        {
+          "name": "Bhabhi",
+          "count": 178,
+          "avg_length": 15
+        }
+      ],
+      "peak_hour": 22,
+      "peak_day": "Monday",
+      "hourly_distribution": [
+        5,
+        12,
+        3,
+        1,
+        3,
+        1,
+        8,
+        15,
+        48,
+        40,
+        5,
+        2,
+        8,
+        1,
+        0,
+        5,
+        0,
+        22,
+        22,
+        26,
+        50,
+        50,
+        63,
+        22
+      ],
+      "day_of_week_distribution": [
+        87,
+        62,
+        45,
+        64,
+        53,
+        56,
+        45
+      ],
+      "activity_heatmap": {
+        "4": {
+          "20": 4,
+          "7": 2,
+          "12": 8,
+          "21": 4,
+          "8": 2,
+          "1": 2,
+          "17": 17,
+          "18": 6,
+          "19": 3,
+          "10": 3,
+          "11": 2
+        },
+        "5": {
+          "0": 3,
+          "2": 3,
+          "4": 2,
+          "5": 1,
+          "6": 3,
+          "7": 8,
+          "23": 3,
+          "20": 4,
+          "21": 8,
+          "18": 5,
+          "19": 6,
+          "8": 3,
+          "10": 2,
+          "17": 5
+        },
+        "6": {
+          "1": 3,
+          "7": 1,
+          "8": 1,
+          "21": 1,
+          "22": 2,
+          "9": 36,
+          "4": 1
+        },
+        "0": {
+          "1": 7,
+          "22": 24,
+          "23": 1,
+          "20": 18,
+          "21": 22,
+          "18": 11,
+          "19": 4
+        },
+        "1": {
+          "0": 1,
+          "8": 2,
+          "13": 1,
+          "22": 24,
+          "23": 14,
+          "19": 6,
+          "20": 5,
+          "21": 4,
+          "15": 5
+        },
+        "2": {
+          "0": 1,
+          "3": 1,
+          "6": 3,
+          "7": 1,
+          "8": 1,
+          "9": 2,
+          "19": 6,
+          "20": 14,
+          "22": 8,
+          "23": 4,
+          "21": 4
+        },
+        "3": {
+          "6": 2,
+          "7": 3,
+          "8": 39,
+          "9": 2,
+          "21": 7,
+          "20": 5,
+          "19": 1,
+          "22": 5
+        }
+      },
+      "avg_message_length": 11.8,
+      "media_count": 33,
+      "media_breakdown": {
+        "image": 33,
+        "links": 11
+      },
+      "total_emojis": 0,
+      "unique_emojis": 0,
+      "top_emojis": [],
+      "top_words": [
+        {
+          "word": "che",
+          "count": 16
+        },
+        {
+          "word": "call",
+          "count": 9
+        },
+        {
+          "word": "roadster",
+          "count": 9
+        },
+        {
+          "word": "kidhu",
+          "count": 7
+        },
+        {
+          "word": "com",
+          "count": 7
+        },
+        {
+          "word": "check",
+          "count": 7
+        },
+        {
+          "word": "shirt",
+          "count": 7
+        },
+        {
+          "word": "hve",
+          "count": 6
+        },
+        {
+          "word": "sangria",
+          "count": 6
+        },
+        {
+          "word": "embroidered",
+          "count": 6
+        },
+        {
+          "word": "kurta",
+          "count": 6
+        },
+        {
+          "word": "dupatta",
+          "count": 6
+        },
+        {
+          "word": "http",
+          "count": 6
+        },
+        {
+          "word": "www",
+          "count": 6
+        },
+        {
+          "word": "myntra",
+          "count": 6
+        },
+        {
+          "word": "mailers",
+          "count": 6
+        },
+        {
+          "word": "buy",
+          "count": 6
+        },
+        {
+          "word": "lifestyle",
+          "count": 6
+        },
+        {
+          "word": "printed",
+          "count": 6
+        },
+        {
+          "word": "drop",
+          "count": 6
+        },
+        {
+          "word": "shoulder",
+          "count": 6
+        },
+        {
+          "word": "sleeves",
+          "count": 6
+        },
+        {
+          "word": "oversized",
+          "count": 6
+        },
+        {
+          "word": "phone",
+          "count": 5
+        },
+        {
+          "word": "chu",
+          "count": 5
+        },
+        {
+          "word": "hie",
+          "count": 5
+        },
+        {
+          "word": "jay",
+          "count": 5
+        },
+        {
+          "word": "nahi",
+          "count": 5
+        },
+        {
+          "word": "ohkay",
+          "count": 5
+        },
+        {
+          "word": "etle",
+          "count": 5
+        },
+        {
+          "word": "chalu",
+          "count": 5
+        },
+        {
+          "word": "https",
+          "count": 5
+        },
+        {
+          "word": "set",
+          "count": 5
+        },
+        {
+          "word": "kro",
+          "count": 4
+        },
+        {
+          "word": "gare",
+          "count": 4
+        },
+        {
+          "word": "sui",
+          "count": 4
+        },
+        {
+          "word": "chhe",
+          "count": 4
+        },
+        {
+          "word": "sorry",
+          "count": 4
+        },
+        {
+          "word": "nathi",
+          "count": 4
+        },
+        {
+          "word": "youtu",
+          "count": 4
+        },
+        {
+          "word": "ethnic",
+          "count": 4
+        },
+        {
+          "word": "motifs",
+          "count": 4
+        },
+        {
+          "word": "lai",
+          "count": 3
+        },
+        {
+          "word": "maro",
+          "count": 3
+        },
+        {
+          "word": "vat",
+          "count": 3
+        },
+        {
+          "word": "batau",
+          "count": 3
+        },
+        {
+          "word": "maf",
+          "count": 3
+        },
+        {
+          "word": "shorts",
+          "count": 3
+        },
+        {
+          "word": "tme",
+          "count": 3
+        },
+        {
+          "word": "apparel",
+          "count": 3
+        },
+        {
+          "word": "yufta",
+          "count": 3
+        },
+        {
+          "word": "topwear",
+          "count": 3
+        },
+        {
+          "word": "hii",
+          "count": 3
+        },
+        {
+          "word": "krva",
+          "count": 2
+        },
+        {
+          "word": "krati",
+          "count": 2
+        },
+        {
+          "word": "ayo",
+          "count": 2
+        },
+        {
+          "word": "charge",
+          "count": 2
+        },
+        {
+          "word": "jode",
+          "count": 2
+        },
+        {
+          "word": "jaise",
+          "count": 2
+        },
+        {
+          "word": "voice",
+          "count": 2
+        }
+      ]
+    },
+    "ai_insights": [
+      {
+        "category": "Overview",
+        "content": "This chat spans 55 days with 412 total messages."
+      },
+      {
+        "category": "Top Sender",
+        "content": "Patel Krati is the most active participant."
+      },
+      {
+        "category": "Activity",
+        "content": "Conversations peak at 22:00 on Mondays."
+      },
+      {
+        "category": "Media",
+        "content": "33 media items were shared."
+      },
+      {
+        "category": "Emojis",
+        "content": "0 emojis were used across 0 unique types."
+      }
+    ],
+    "chat_context": "{\n  \"total_messages\": 412,\n  \"participants\": [\n    \"Bhabhi\",\n    \"Patel Krati\"\n  ],\n  \"date_range\": \"Jun 21, 2024 \\u2013 Aug 16, 2024\",\n  \"days_span\": 55,\n  \"top_senders\": [\n    {\n      \"name\": \"Patel Krati\",\n      \"count\": 201,\n      \"avg_length\": 9\n    },\n    {\n      \"name\": \"Bhabhi\",\n      \"count\": 178,\n      \"avg_length\": 15\n    }\n  ],\n  \"peak_hour\": 22,\n  \"peak_day\": \"Monday\",\n  \"avg_message_length\": 11.8,\n  \"avg_messages_per_day\": 7.5,\n  \"media_count\": 33,\n  \"media_breakdown\": {\n    \"image\": 33,\n    \"links\": 11\n  },\n  \"total_emojis\": 0,\n  \"top_emojis\": [],\n  \"top_words\": [\n    {\n      \"word\": \"che\",\n      \"count\": 16\n    },\n    {\n      \"word\": \"call\",\n      \"count\": 9\n    },\n    {\n      \"word\": \"roadster\",\n      \"count\": 9\n    },\n    {\n      \"word\": \"kidhu\",\n      \"count\": 7\n    },\n    {\n      \"word\": \"com\",\n      \"count\": 7\n    },\n    {\n      \"word\": \"check\",\n      \"count\": 7\n    },\n    {\n      \"word\": \"shirt\",\n      \"count\": 7\n    },\n    {\n      \"word\": \"hve\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"sangria\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"embroidered\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"kurta\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"dupatta\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"http\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"www\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"myntra\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"mailers\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"buy\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"lifestyle\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"printed\",\n      \"count\": 6\n    },\n    {\n      \"word\": \"drop\",\n      \"count\": 6\n    }\n  ],\n  \"sample_messages\": [\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-21T20:54:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Mu pipi krva uthyo to krati no phone lai ayo chu nd maro charge ma mukine ayo chu\",\n      \"ts\": \"2024-06-22T00:39:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"So call me here\",\n      \"ts\": \"2024-06-22T00:39:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"When you get relieved\",\n      \"ts\": \"2024-06-22T00:39:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Sure\",\n      \"ts\": \"2024-06-22T02:04:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"The store is sooooo fucking busy yrrr\",\n      \"ts\": \"2024-06-22T02:37:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\\u00f0\\u0178 \\u0303\\u00ad\",\n      \"ts\": \"2024-06-22T02:37:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Now I\\u00e2\\u20acTMll have new cuts everyday\",\n      \"ts\": \"2024-06-22T04:05:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-22T05:40:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-22T06:24:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-22T07:15:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Hie\",\n      \"ts\": \"2024-06-22T07:16:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Su kro ri\",\n      \"ts\": \"2024-06-22T07:17:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"???\",\n      \"ts\": \"2024-06-22T07:17:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Papa thi vat\",\n      \"ts\": \"2024-06-22T07:17:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Okay\",\n      \"ts\": \"2024-06-22T07:18:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Hi\",\n      \"ts\": \"2024-06-22T07:18:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Ji\",\n      \"ts\": \"2024-06-22T07:18:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\\u00f0\\u0178 \\u0303\\u2039\",\n      \"ts\": \"2024-06-22T23:59:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\\u00f0\\u0178 \\u0303\\u201a\",\n      \"ts\": \"2024-06-22T23:59:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Made by vasanthi\",\n      \"ts\": \"2024-06-23T01:19:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Not that tasty but it\\u00e2\\u20acTMs fine\",\n      \"ts\": \"2024-06-23T01:19:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\\u00f0\\u0178TM\\u201a\",\n      \"ts\": \"2024-06-23T01:19:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-23T07:23:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-23T08:20:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Dika kehvanu rai gayu\",\n      \"ts\": \"2024-06-24T01:43:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Krati no phone mari jode che nd maro gare charge ma che\",\n      \"ts\": \"2024-06-24T01:43:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Ok\",\n      \"ts\": \"2024-06-24T01:46:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Me ema msgs b karya\",\n      \"ts\": \"2024-06-24T01:46:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Reply no wait karati ti\",\n      \"ts\": \"2024-06-24T01:46:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"How can u do this\",\n      \"ts\": \"2024-06-24T01:46:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"??\",\n      \"ts\": \"2024-06-24T01:46:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-24T22:31:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-24T22:41:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-24T22:58:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Sui jaje\",\n      \"ts\": \"2024-06-24T22:58:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Bhagwan nu name lai ne\",\n      \"ts\": \"2024-06-24T22:58:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Sui j jaise\",\n      \"ts\": \"2024-06-24T22:59:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Okay\",\n      \"ts\": \"2024-06-24T22:59:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-24T23:31:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T00:15:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T08:37:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T13:31:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:11:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:11:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:11:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:12:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:12:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:12:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Bhabhi phone to upado ek mast vastu batau\",\n      \"ts\": \"2024-06-25T22:12:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:12:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:12:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Jay e kidhu ne tane\",\n      \"ts\": \"2024-06-25T22:13:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Voice message nu?\",\n      \"ts\": \"2024-06-25T22:13:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Juthhu bolish to Hu tarathi b vat ni karu\",\n      \"ts\": \"2024-06-25T22:14:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Okay ?\",\n      \"ts\": \"2024-06-25T22:14:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:14:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T22:53:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Ni batau\",\n      \"ts\": \"2024-06-25T23:12:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Kidhu\",\n      \"ts\": \"2024-06-25T23:12:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Modhu\",\n      \"ts\": \"2024-06-25T23:12:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Etlo j problem chhe to\",\n      \"ts\": \"2024-06-25T23:12:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Maf kro mane bs hve maf kro biju kaij kehvu nthi nd kaise nahi hve mu bs atlu maf kro mane\",\n      \"ts\": \"2024-06-25T23:13:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T23:13:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\\u00f0\\u0178TM\\u008f\\u00f0\\u0178\\u008f\\u00bb\",\n      \"ts\": \"2024-06-25T23:13:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-25T23:14:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Mu avi jaise tya pachi apde bnne karavisu\",\n      \"ts\": \"2024-06-25T23:33:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Don't worry\",\n      \"ts\": \"2024-06-25T23:33:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Ohkay \\u00e2\\u009d\\u00a4\\u00ef \\u0327\\u008f\\u00f0\\u0178\\u00ab\\u00a2\",\n      \"ts\": \"2024-06-25T23:33:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T00:36:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T06:06:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T06:35:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T06:58:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T07:07:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T08:32:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T09:00:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T09:42:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Hello\",\n      \"ts\": \"2024-06-26T19:05:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Where is jay ?\",\n      \"ts\": \"2024-06-26T19:05:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Niche che\",\n      \"ts\": \"2024-06-26T19:15:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Aavya Gare ?\",\n      \"ts\": \"2024-06-26T20:45:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Naaa\",\n      \"ts\": \"2024-06-26T20:45:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\\u00f0\\u0178\\u00a4\\u00a6\\u00f0\\u0178\\u008f\\u00bb\\u00e2\\u20ac\\u008d\\u00e2TM\\u20ac\\u00ef \\u0327\\u008f\",\n      \"ts\": \"2024-06-26T20:45:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Aave etle k j mne call kare\",\n      \"ts\": \"2024-06-26T20:45:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Haa\",\n      \"ts\": \"2024-06-26T20:45:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T22:36:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T22:51:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T22:51:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-26T22:53:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-27T06:34:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-27T06:37:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-27T07:00:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-27T07:30:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-27T08:27:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-27T08:27:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"\",\n      \"ts\": \"2024-06-27T08:27:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"Jayu\",\n      \"ts\": \"2024-06-27T08:42:00\"\n    },\n    {\n      \"sender\": \"Bhabhi\",\n      \"content\": \"???\",\n      \"ts\": \"2024-06-27T08:42:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Group call na kr\",\n      \"ts\": \"2024-06-27T08:42:00\"\n    },\n    {\n      \"sender\": \"Patel Krati\",\n      \"content\": \"Gare hou tai\",\n      \"ts\": \"2024-06-27T08:42:00\"\n    }\n  ]\n}",
+    "message_count": 412
   }
 ]
